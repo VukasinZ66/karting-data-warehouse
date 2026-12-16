@@ -1,0 +1,6 @@
+*.bak
+*.log
+shared.xml
+kettle.properties
+.DS_Store
+Thumbs.db
